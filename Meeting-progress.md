@@ -1,9 +1,9 @@
 # Welcome to the progress update
 
 ## Meeting 1: Saturday (May 9)
-We discussed regarding milestone 4, and divided work between 3 of us.
-We discussed about the development part for user stories planned for Sprint 0.
-We discussed about the bugs we received during testing of the code previously implemented.
+* We discussed regarding milestone 4, and divided work between 3 of us.
+* We discussed about the development part for user stories planned for Sprint 0.
+* We discussed about the bugs we received during testing of the code previously implemented.
 We shared our ideas to help fix the bugs in the code.
 We decided to meet again on Tuesday to discuss the progress.
 We discussed on the logic to implement signup page.
